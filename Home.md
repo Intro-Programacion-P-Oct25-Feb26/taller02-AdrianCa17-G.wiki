@@ -66,6 +66,9 @@ git push
 
 Es posible que deba usar el proceso de autenticación con el token (creado previamente)
 
+<img width="458" height="422" alt="image" src="https://github.com/user-attachments/assets/45919f90-b7a9-4503-b1a5-352504ced66c" />
+
+
 9. Verificar que el repositorio en su cuenta de GitHub esté actualizado; en caso de no estar actualizado, **debe revisar los casos previos**.
 
 <img width="1167" height="537" alt="image" src="https://github.com/user-attachments/assets/c52d71aa-4c30-49cc-ba35-a21c02060306" />
