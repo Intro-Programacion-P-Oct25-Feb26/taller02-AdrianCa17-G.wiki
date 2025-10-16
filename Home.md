@@ -60,10 +60,10 @@ git commit -a -m "primer commit"
 
 ```
 git push
-
+```
 <img width="742" height="290" alt="image" src="https://github.com/user-attachments/assets/77bfc39b-781e-4721-9047-0143f3cc88c5" />
 
-```
+
 Es posible que deba usar el proceso de autenticación con el token (creado previamente)
 
 9. Verificar que el repositorio en su cuenta de GitHub esté actualizado; en caso de no estar actualizado, **debe revisar los casos previos**.
